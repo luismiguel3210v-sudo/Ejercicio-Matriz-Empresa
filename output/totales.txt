@@ -1,0 +1,32 @@
+Resultados de la empresas 
+
+Microsoft
+Ganancia total 2023: 11000
+Ganancia total 2024: 12900
+Ganancia total 2025: 12000
+Ganancia total de los 3 años: 35900
+                        
+Apple
+Ganancia total 2023: 5100
+Ganancia total 2024: 5600
+Ganancia total 2025: 9400
+Ganancia total de los 3 años: 20100
+                        
+Google
+Ganancia total 2023: 5200
+Ganancia total 2024: 6600
+Ganancia total 2025: 10300
+Ganancia total de los 3 años: 22100
+                        
+Warner
+Ganancia total 2023: 5400
+Ganancia total 2024: 8800
+Ganancia total 2025: 10800
+Ganancia total de los 3 años: 25000
+                        
+Disney
+Ganancia total 2023: 4500
+Ganancia total 2024: 7500
+Ganancia total 2025: 9900
+Ganancia total de los 3 años: 21900
+                        
