@@ -78,7 +78,7 @@ int main() {
         cout << "Ganancia total de los 3 años: " << totalGeneral[i] << endl;
         cout << "                          " << endl;
     }
-    totales << "Resultados de la empresas \n\n";
+    totales << "Resultados de las empresas \n\n";
 
     for (int i = 0; i < 5; i++) {
 
